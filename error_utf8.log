@@ -1,0 +1,447 @@
+﻿.\venv\Scripts\python
+.exe : 2026-03-09 
+21:29:53,359 - 
+nova_act.nova_act - 
+WARNING - Note: 
+Using 
+nova.amazon.com free 
+version API Key from 
+environment variable 
+'NOVA_ACT_API_KEY'. 
+Ignoring AWS 
+Credentials.
+At line:1 char:51
++ ... adless": 
+false}'; .\venv\Scrip
+ts\python.exe 
+main.py > output.log 
+2>&1
++                    
+   ~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~
+    + CategoryInfo   
+           : NotSpe  
+  cified: (2026-03   
+ -09 21:2...WS Cr    
+edentials.:Strin    
+g) [], RemoteExc    
+eption
+    + FullyQualified 
+   ErrorId : Native  
+  CommandError
+ 
+Running on Nova Act 
+Free Version. Amazon 
+collects data on 
+interactions on this 
+version. See more 
+details at 
+nova.amazon.com/act
+
+2026-03-09 
+21:29:58,917 - nova_a
+ct.types.workflow - 
+INFO - Created 
+workflow run 019cd44a
+-dccb-71ee-968c-1aa5a
+db7f453 with model 
+nova-act-preview.
+2026-03-09 
+21:30:04,400 - nova_a
+ct.tools.browser.defa
+ult.playwright - 
+ERROR - Failed to 
+start and initialize 
+Playwright for 
+NovaAct: 
+BrowserType.launch: 
+Arguments can not 
+specify page to be 
+opened
+Traceback (most 
+recent call last):
+  File "C:\Users\oshe
+v\Documents\nova-act-
+hackathon\venv\Lib\si
+te-packages\nova_act\
+tools\browser\default
+\playwright.py", 
+line 321, in start
+    browser = self._p
+laywright.chromium.la
+unch(
+              ^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^
+^^^^^
+  File "C:\Users\oshe
+v\Documents\nova-act-
+hackathon\venv\Lib\si
+te-packages\playwrigh
+t\sync_api\_generated
+.py", line 14532, in 
+launch
+    self._sync(
+  File "C:\Users\oshe
+v\Documents\nova-act-
+hackathon\venv\Lib\si
+te-packages\playwrigh
+t\_impl\_sync_base.py
+", line 115, in _sync
+    return 
+task.result()
+           
+^^^^^^^^^^^^^
+  File "C:\Users\oshe
+v\Documents\nova-act-
+hackathon\venv\Lib\si
+te-packages\playwrigh
+t\_impl\_browser_type
+.py", line 98, in 
+launch
+    await 
+self._channel.send(
+  File "C:\Users\oshe
+v\Documents\nova-act-
+hackathon\venv\Lib\si
+te-packages\playwrigh
+t\_impl\_connection.p
+y", line 69, in send
+    return await self
+._connection.wrap_api
+_call(
+           ^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^
+^^^^^^
+  File "C:\Users\oshe
+v\Documents\nova-act-
+hackathon\venv\Lib\si
+te-packages\playwrigh
+t\_impl\_connection.p
+y", line 559, in 
+wrap_api_call
+    raise 
+rewrite_error(error, 
+f"{parsed_st['apiName
+']}: {error}") from 
+None
+playwright._impl._err
+ors.Error: 
+BrowserType.launch: 
+Arguments can not 
+specify page to be 
+opened
+2026-03-09 
+21:30:04,427 - 
+nova_act.nova_act - 
+ERROR - Failed to 
+start the actuator: 
+Failed to start and 
+initialize 
+Playwright for 
+NovaAct
+Traceback (most 
+recent call last):
+  File "C:\Users\oshe
+v\Documents\nova-act-
+hackathon\venv\Lib\si
+te-packages\nova_act\
+tools\browser\default
+\playwright.py", 
+line 321, in start
+    browser = self._p
+laywright.chromium.la
+unch(
+              ^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^
+^^^^^
+  File "C:\Users\oshe
+v\Documents\nova-act-
+hackathon\venv\Lib\si
+te-packages\playwrigh
+t\sync_api\_generated
+.py", line 14532, in 
+launch
+    self._sync(
+  File "C:\Users\oshe
+v\Documents\nova-act-
+hackathon\venv\Lib\si
+te-packages\playwrigh
+t\_impl\_sync_base.py
+", line 115, in _sync
+    return 
+task.result()
+           
+^^^^^^^^^^^^^
+  File "C:\Users\oshe
+v\Documents\nova-act-
+hackathon\venv\Lib\si
+te-packages\playwrigh
+t\_impl\_browser_type
+.py", line 98, in 
+launch
+    await 
+self._channel.send(
+  File "C:\Users\oshe
+v\Documents\nova-act-
+hackathon\venv\Lib\si
+te-packages\playwrigh
+t\_impl\_connection.p
+y", line 69, in send
+    return await self
+._connection.wrap_api
+_call(
+           ^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^
+^^^^^^
+  File "C:\Users\oshe
+v\Documents\nova-act-
+hackathon\venv\Lib\si
+te-packages\playwrigh
+t\_impl\_connection.p
+y", line 559, in 
+wrap_api_call
+    raise 
+rewrite_error(error, 
+f"{parsed_st['apiName
+']}: {error}") from 
+None
+playwright._impl._err
+ors.Error: 
+BrowserType.launch: 
+Arguments can not 
+specify page to be 
+opened
+
+The above exception 
+was the direct cause 
+of the following 
+exception:
+
+Traceback (most 
+recent call last):
+  File "C:\Users\oshe
+v\Documents\nova-act-
+hackathon\venv\Lib\si
+te-packages\nova_act\
+nova_act.py", line 
+708, in start
+    self._actuator.st
+art(starting_page=sel
+f._starting_page, ses
+sion_logs_directory=s
+elf._session_logs_dir
+ectory)
+  File "C:\Users\oshe
+v\Documents\nova-act-
+hackathon\venv\Lib\si
+te-packages\nova_act\
+tools\browser\default
+\default_nova_local_b
+rowser_actuator.py", 
+line 89, in start
+    self._playwright_
+manager.start(kwargs.
+get("session_logs_dir
+ectory"))
+  File "C:\Users\oshe
+v\Documents\nova-act-
+hackathon\venv\Lib\si
+te-packages\nova_act\
+tools\browser\default
+\playwright.py", 
+line 349, in start
+    raise 
+StartFailed("Failed 
+to start and 
+initialize 
+Playwright for 
+NovaAct") from e
+nova_act.types.errors
+.StartFailed: Failed 
+to start and 
+initialize 
+Playwright for 
+NovaAct
+
+end session: 019cd44a
+-e320-7982-b7f4-45ef2
+6c79cdf
+
+2026-03-09 
+21:30:06,420 - nova_a
+ct.types.workflow - 
+INFO - Updated 
+workflow run 019cd44a
+-dccb-71ee-968c-1aa5a
+db7f453 status to 
+'SUCCEEDED'
+Found 3 pending orders.
+Initializing Nova Act Agent Loop...
+
+========================================
+--- Processing Order: ORD-1001 ---
+========================================
+Traceback (most 
+recent call last):
+  File "C:\Users\oshe
+v\Documents\nova-act-
+hackathon\venv\Lib\si
+te-packages\nova_act\
+tools\browser\default
+\playwright.py", 
+line 321, in start
+    browser = self._p
+laywright.chromium.la
+unch(
+              ^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^
+^^^^^
+  File "C:\Users\oshe
+v\Documents\nova-act-
+hackathon\venv\Lib\si
+te-packages\playwrigh
+t\sync_api\_generated
+.py", line 14532, in 
+launch
+    self._sync(
+  File "C:\Users\oshe
+v\Documents\nova-act-
+hackathon\venv\Lib\si
+te-packages\playwrigh
+t\_impl\_sync_base.py
+", line 115, in _sync
+    return 
+task.result()
+           
+^^^^^^^^^^^^^
+  File "C:\Users\oshe
+v\Documents\nova-act-
+hackathon\venv\Lib\si
+te-packages\playwrigh
+t\_impl\_browser_type
+.py", line 98, in 
+launch
+    await 
+self._channel.send(
+  File "C:\Users\oshe
+v\Documents\nova-act-
+hackathon\venv\Lib\si
+te-packages\playwrigh
+t\_impl\_connection.p
+y", line 69, in send
+    return await self
+._connection.wrap_api
+_call(
+           ^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^
+^^^^^^
+  File "C:\Users\oshe
+v\Documents\nova-act-
+hackathon\venv\Lib\si
+te-packages\playwrigh
+t\_impl\_connection.p
+y", line 559, in 
+wrap_api_call
+    raise 
+rewrite_error(error, 
+f"{parsed_st['apiName
+']}: {error}") from 
+None
+playwright._impl._err
+ors.Error: 
+BrowserType.launch: 
+Arguments can not 
+specify page to be 
+opened
+
+The above exception 
+was the direct cause 
+of the following 
+exception:
+
+Traceback (most 
+recent call last):
+  File "C:\Users\oshe
+v\Documents\nova-act-
+hackathon\venv\Lib\si
+te-packages\nova_act\
+nova_act.py", line 
+708, in start
+    self._actuator.st
+art(starting_page=sel
+f._starting_page, ses
+sion_logs_directory=s
+elf._session_logs_dir
+ectory)
+  File "C:\Users\oshe
+v\Documents\nova-act-
+hackathon\venv\Lib\si
+te-packages\nova_act\
+tools\browser\default
+\default_nova_local_b
+rowser_actuator.py", 
+line 89, in start
+    self._playwright_
+manager.start(kwargs.
+get("session_logs_dir
+ectory"))
+  File "C:\Users\oshe
+v\Documents\nova-act-
+hackathon\venv\Lib\si
+te-packages\nova_act\
+tools\browser\default
+\playwright.py", 
+line 349, in start
+    raise 
+StartFailed("Failed 
+to start and 
+initialize 
+Playwright for 
+NovaAct") from e
+nova_act.types.errors
+.StartFailed: Failed 
+to start and 
+initialize 
+Playwright for 
+NovaAct
+
+The above exception 
+was the direct cause 
+of the following 
+exception:
+
+Traceback (most 
+recent call last):
+  File "C:\Users\oshe
+v\Documents\nova-act-
+hackathon\main.py", 
+line 82, in <module>
+    main()
+  File "C:\Users\oshe
+v\Documents\nova-act-
+hackathon\main.py", 
+line 77, in main
+    process_order(api
+_key, order)
+  File "C:\Users\oshe
+v\Documents\nova-act-
+hackathon\main.py", 
+line 29, in 
+process_order
+    agent.start()
+  File "C:\Users\oshe
+v\Documents\nova-act-
+hackathon\venv\Lib\si
+te-packages\nova_act\
+nova_act.py", line 
+724, in start
+    raise 
+StartFailed(str(e)) 
+from e
+nova_act.types.errors
+.StartFailed: Failed 
+to start and 
+initialize 
+Playwright for 
+NovaAct
